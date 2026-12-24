@@ -3,7 +3,7 @@
 
 package:
   name: r-pdtoolkit
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7354bc80a298eecaeac2cda824d7825447b1cc914429d8129e48840ab82b9a3c
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
